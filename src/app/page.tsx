@@ -66,6 +66,27 @@ export default function ECDATDashboard() {
             {isLoading ? "Scanning Engine Active..." : "Run PQC Analysis"}
           </button>
         </div>
+        <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-zinc-400">
+          <span>Demo repository (click to fill):</span>
+          <button
+            type="button"
+            onClick={() =>
+              setRepoUrl("https://github.com/saitharunpotluri-creator/practice-repo")
+            }
+            className="font-mono text-emerald-400 hover:text-emerald-300 underline underline-offset-4 cursor-pointer"
+          >
+            https://github.com/saitharunpotluri-creator/practice-repo
+          </button>
+          <span className="text-zinc-600">•</span>
+          <a
+            href="https://github.com/saitharunpotluri-creator/practice-repo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-zinc-500 hover:text-zinc-300 transition-colors"
+          >
+            View on GitHub ↗
+          </a>
+        </div>
       </div>
 
       {/* Error Message */}
