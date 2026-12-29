@@ -17,7 +17,7 @@ export default function ECDATDashboard() {
 
     try {
       // Pointing to your working 8080 port
-      const response = await fetch("http://127.0.0.1:8080/api/scan", {
+      const response = await fetch("https://ecdat-s8dn.onrender.com/api/scan", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
